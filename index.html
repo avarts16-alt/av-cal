@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AV ARTS Calendar 2026</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#121212">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('service-worker.js');
+      });
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <img src="av.jpg" alt="AV ARTS Logo" class="logo" />
+    <h1>AV ARTS Calendar 2026</h1>
+  </header>
+  <main>
+    <iframe src="AV_ARTS_CALENDAR_2026.pdf" title="AV ARTS Calendar 2026" class="pdf-viewer"></iframe>
+  </main>
+  <footer>
+    <p>© 2026 AV ARTS | Offline Mobile App</p>
+  </footer>
+</body>
+</html>
